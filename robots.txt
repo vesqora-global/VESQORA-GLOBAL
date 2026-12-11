@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vesqora-global.github.io/vesqora/sitemap.xml
