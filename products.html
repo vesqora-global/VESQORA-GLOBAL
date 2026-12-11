@@ -1,160 +1,20 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Products | VESQORA GLOBAL</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<style>
-.catalog {max-width:1150px;margin:auto;padding:50px 24px 80px}
-.catalog-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.category-card {background:#faf9f4;border:1px solid #e2dfd5;cursor:pointer;transition:.25s}
-.category-card:hover {transform:translateY(-5px);box-shadow:0 12px 28px #00000012}
-.category-card img {width:100%;height:175px;object-fit:cover;display:block}
-.category-content {padding:22px}
-.category-content small {color:#a88a54;letter-spacing:2px;font-size:10px}
-.category-content h2 {font:600 25px 'Playfair Display';color:#173d2b;margin:10px 0}
-.category-content p {font-size:13px;line-height:1.7;color:#68736b}
-.open-category {display:inline-block;margin-top:12px;color:#173d2b;font-size:12px;font-weight:700;border-bottom:1px solid #a88a54;padding-bottom:5px}
-.product-details {display:none;background:#fff;padding:24px;border:1px solid #e2dfd5;border-top:0}
-.product-details.show {display:block}
-.product-details h3 {font:600 22px 'Playfair Display';color:#173d2b;margin:0 0 15px}
-.product-list {display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.product-item {padding:15px;background:#f5f4ee;display:flex;align-items:center;justify-content:space-between;gap:10px}
-.product-item span {font-size:14px;color:#26352b;font-weight:600}
-.product-item a {font-size:11px;color:#17633f;font-weight:700;text-decoration:none;white-space:nowrap}
-.product-item a:hover {text-decoration:underline}
-.category-note {font-size:12px;color:#68736b;margin-top:18px}
-@media(max-width:800px){.catalog-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:540px){.catalog-grid{grid-template-columns:1fr}.category-card img{height:190px}.product-list{grid-template-columns:1fr}}
-</style>
-</head>
-
-<body>
-
-<header class="header">
-<a class="brand" href="index.html">
-<span class="brand-mark">V</span>
-<span>VESQORA <b>GLOBAL</b><small>INTERNATIONAL TRADE</small></span>
-</a>
-<button class="menu" aria-label="Open navigation">☰</button>
-<nav>
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a class="active" href="products.html">Products</a>
-<a href="markets.html">Markets</a>
-<a href="quality.html">Quality</a>
-<a class="nav-cta" href="contact.html">Enquire now ↗</a>
-</nav>
-</header>
-
-<main>
-<section class="page-hero">
-<p class="eyebrow">OUR PRODUCT CATEGORIES</p>
-<h1>Explore our<br><em>products.</em></h1>
-<p class="lead">Choose a category below to explore our product range and send an enquiry.</p>
-</section>
-
-<section class="catalog">
-<div class="catalog-grid">
-
-<div>
-<div class="category-card" onclick="toggleCategory('goat')">
-<img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&w=800&q=80" alt="Goats">
-<div class="category-content">
-<small>01 / LIVESTOCK</small>
-<h2>Goat Products</h2>
-<p>Goats, goat milk and goat meat.</p>
-<span class="open-category">EXPLORE PRODUCTS ↓</span>
-</div>
-</div>
-<div class="product-details" id="goat">
-<h3>Goat Products</h3>
-<div class="product-list">
-<div class="product-item"><span>Live Goats</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20live%20goats." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Goat Milk</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20goat%20milk." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Goat Meat</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20goat%20meat." target="_blank">Enquire ↗</a></div>
-</div>
-<p class="category-note">Contact us for availability, quantity and specifications.</p>
-</div>
-</div>
-
-<div>
-<div class="category-card" onclick="toggleCategory('poultry')">
-<img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=800&q=80" alt="Poultry chickens">
-<div class="category-content">
-<small>02 / POULTRY</small>
-<h2>Poultry Products</h2>
-<p>Chicken, chicks and eggs.</p>
-<span class="open-category">EXPLORE PRODUCTS ↓</span>
-</div>
-</div>
-<div class="product-details" id="poultry">
-<h3>Poultry Products</h3>
-<div class="product-list">
-<div class="product-item"><span>Chicken</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20chicken." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Day-old Chicks</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20chicks." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Eggs</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20eggs." target="_blank">Enquire ↗</a></div>
-</div>
-<p class="category-note">Contact us for availability, quantity and specifications.</p>
-</div>
-</div>
-
-<div>
-<div class="category-card" onclick="toggleCategory('dairy')">
-<img src="YOUR_GOAT_MILK_IMAGE_URL" alt="Goat milk bottle with goat logo">
-<div class="category-content">
-<small>03 / DAIRY</small>
-<h2>Dairy Products</h2>
-<p>Goat milk, paneer, ghee and yogurt.</p>
-<span class="open-category">EXPLORE PRODUCTS ↓</span>
-</div>
-</div>
-<div class="product-details" id="dairy">
-<h3>Dairy Products</h3>
-<div class="product-list">
-<div class="product-item"><span>Goat Milk</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20goat%20milk." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Paneer</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20paneer." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Ghee</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20ghee." target="_blank">Enquire ↗</a></div>
-<div class="product-item"><span>Yogurt</span><a href="https://wa.me/919359278664?text=Hello%2C%20I%20am%20interested%20in%20yogurt." target="_blank">Enquire ↗</a></div>
-</div>
-<p class="category-note">Contact us for availability, quantity and specifications.</p>
-</div>
-</div>
-
-</div>
-
-<p style="text-align:center;margin-top:35px;font-size:13px;color:#68736b">
-For product enquiries: <a href="mailto:vsmglobal5@gmail.com" style="color:#173d2b">vsmglobal5@gmail.com</a>
-</p>
-</section>
-</main>
-
-<footer>
-<a class="brand footer-brand" href="index.html">
-<span class="brand-mark">V</span>
-<span>VESQORA <b>GLOBAL</b><small>INTERNATIONAL TRADE</small></span>
-</a>
-<p>Global Trade. Trusted Partnerships.</p>
-<div class="footer-bottom">
-<span>© 2026 VESQORA GLOBAL. All rights reserved.</span>
-<span>India · International Trade</span>
-</div>
-</footer>
-
-<script src="assets/script.js"></script>
-<script>
-function toggleCategory(id) {
-  const panel = document.getElementById(id);
-  const wasOpen = panel.classList.contains('show');
-  document.querySelectorAll('.product-details').forEach(item => item.classList.remove('show'));
-  if (!wasOpen) {
-    panel.classList.add('show');
-    panel.scrollIntoView({behavior:'smooth',block:'nearest'});
-  }
-}
-</script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore goat, poultry and dairy products from VESQORA GLOBAL."><title>Products | VESQORA GLOBAL</title><link rel="icon" href="assets/favicon.svg"><style>
+:root{--ink:#13251f;--green:#183c30;--gold:#d7ad61;--cream:#f6f5ef;--muted:#66736c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}header{position:sticky;top:0;background:#f6f5eff5;z-index:5;border-bottom:1px solid #e6e4da}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.1em}.brand img{width:44px;height:44px}.navlinks{display:flex;gap:26px;font-size:14px;font-weight:700}.btn{display:inline-block;background:var(--gold);padding:11px 17px;border-radius:4px;font-weight:800;font-size:14px}.hero{background:linear-gradient(110deg,#10251f,#245b45);color:#fff;padding:65px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.1;margin:12px 0}.hero p{color:#dbe5de;max-width:650px;margin:0}.category{padding:65px 0;border-bottom:1px solid #e3e1d8}.category:nth-child(odd){background:#fff}.head{margin-bottom:25px}.head h2{font-size:34px;margin:7px 0}.head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fff;border:1px solid #e8e6de;border-radius:7px;overflow:hidden}.art{height:180px;display:grid;place-items:center;font-size:72px;background:linear-gradient(135deg,#e6ecdf,#c8d7c7)}.body{padding:20px}.body h3{margin:0 0 7px}.body p{color:var(--muted);font-size:14px;margin:0 0 16px}.wa{display:inline-block;background:var(--green);color:#fff;padding:10px 14px;border-radius:4px;font-size:13px;font-weight:800}footer{background:#0d1c17;color:#d7e0da;padding:25px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}@media(max-width:700px){.grid{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:12px}.nav .btn{display:none}}@media(max-width:480px){.grid{grid-template-columns:1fr}.navlinks a:nth-child(2){display:none}.hero{padding:48px 0}.category{padding:48px 0}}</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/favicon.svg" alt=""><span>VESQORA GLOBAL</span></a><nav class="navlinks"><a href="index.html">Home</a><a href="#goat">Goat</a><a href="#poultry">Poultry</a><a href="#dairy">Dairy</a><a href="index.html#contact">Contact</a></nav><a class="btn" href="https://wa.me/919359278664" target="_blank" rel="noopener">WhatsApp Enquiry</a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">VESQORA GLOBAL / PRODUCT CATALOGUE</div><h1>Our Products</h1><p>Explore our goat, poultry and dairy product categories. Select any product to enquire directly through WhatsApp.</p></div></section>
+<section class="category" id="goat"><div class="wrap"><div class="head"><div class="eyebrow">01 / Goat range</div><h2>Goat Products</h2><p>Livestock and goat-origin products.</p></div><div class="grid">
+<article class="product"><div class="art">🐐</div><div class="body"><h3>Live Goats</h3><p>Goat livestock enquiries. Breed, quantity and availability can be discussed.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20live%20goats." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="product"><div class="art">🥛</div><div class="body"><h3>Goat Milk</h3><p>Goat milk product enquiries. Packaging and supply details on request.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20goat%20milk." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="product"><div class="art">🍖</div><div class="body"><h3>Goat Meat</h3><p>Goat meat enquiries. Cuts, quantity and destination details can be discussed.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20goat%20meat." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+</div></div></section>
+<section class="category" id="poultry"><div class="wrap"><div class="head"><div class="eyebrow">02 / Poultry range</div><h2>Poultry Products</h2><p>Birds and poultry-origin products.</p></div><div class="grid">
+<article class="product"><div class="art">🍗</div><div class="body"><h3>Chicken</h3><p>Chicken product enquiries. Specifications and availability on request.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20chicken." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="product"><div class="art">🐣</div><div class="body"><h3>Chicks</h3><p>Day-old or farm chicks enquiries. Type and quantity can be discussed.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20chicks." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="product"><div class="art">🥚</div><div class="body"><h3>Eggs</h3><p>Egg supply enquiries. Quantity, packing and delivery requirements on request.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20eggs." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+</div></div></section>
+<section class="category" id="dairy"><div class="wrap"><div class="head"><div class="eyebrow">03 / Dairy range</div><h2>Dairy Products</h2><p>Milk and dairy product enquiries.</p></div><div class="grid">
+<article class="product"><div class="art">🥛</div><div class="body"><h3>Goat Milk</h3><p>Goat milk enquiries with packaging and quantity details on request.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20goat%20milk." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="product"><div class="art">🧀</div><div class="body"><h3>Paneer</h3><p>Paneer product enquiries. Specifications and supply quantities can be discussed.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20am%20interested%20in%20paneer." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="product"><div class="art">🥣</div><div class="body"><h3>Other Dairy Products</h3><p>Share your dairy product requirement and we can discuss the details.</p><a class="wa" href="https://wa.me/919359278664?text=Hello%20VESQORA%20GLOBAL%2C%20I%20have%20a%20dairy%20product%20enquiry." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+</div></div></section>
+<footer><div class="wrap foot"><span><strong>VESQORA GLOBAL</strong><br>Quality from Farm to Global Markets</span><span>Email: <a href="mailto:vsmglobal5@gmail.com">vsmglobal5@gmail.com</a><br>WhatsApp: <a href="https://wa.me/919359278664">+91 93592 78664</a></span><span>© 2026 VESQORA GLOBAL</span></div></footer></body></html>
